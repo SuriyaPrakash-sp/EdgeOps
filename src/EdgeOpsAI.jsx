@@ -5,7 +5,7 @@ import {
   Search, ChevronDown, Sun, Moon, Bot, X, ChevronRight, ChevronLeft,
   TriangleAlert, CircleCheck, CircleAlert, Circle, Fuel, Gauge,
   Thermometer, Droplets, Activity, Zap, Send, Command, MapPin,
-  Clock, ArrowUpRight, ArrowDownRight, Check, XIcon, Pencil,
+  Clock, ArrowUpRight, ArrowDownRight, Check, Pencil,
   Filter, Download, Calendar, Star, ShieldCheck, PlusCircle,
 } from "lucide-react";
 import {
@@ -786,7 +786,7 @@ function AIRecommendationsPage() {
 
           <div className="flex gap-3 mt-4">
             <button className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-[13px] font-semibold" style={{ background: C.success, color: "#052e12" }}><Check size={15} /> Approve</button>
-            <button className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-[13px] font-semibold" style={{ background: `${C.danger}1A`, color: C.danger }}><XIcon size={15} /> Reject</button>
+            <button className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-[13px] font-semibold" style={{ background: `${C.danger}1A`, color: C.danger }}><X size={15} /> Reject</button>
             <button className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-[13px] font-semibold border" style={{ borderColor: C.border, color: C.text }}><Pencil size={14} /> Modify</button>
           </div>
         </Card>
